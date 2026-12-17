@@ -1,6 +1,6 @@
 {
-  "run_id": "run-20260914T000613Z",
-  "goal": "Validate SuperStore checkout change before merge",
+  "run_id": "run-20260915T204816Z",
+  "goal": "Validate SuperStore checkout change before merge (real subagents: integration-specialist, contract-specialist, testing-specialist, validation-specialist)",
   "waves": [
     {
       "id": "wave-1",

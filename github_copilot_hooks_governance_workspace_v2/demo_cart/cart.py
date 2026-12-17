@@ -71,6 +71,15 @@ class ShoppingCart:
             raise KeyError('producto no encontrado en el carrito')
         del self._items[sku]
 
+    def item_count(self) -> int:
+        """Cantidad total de unidades en el carrito (suma de quantity de cada item)."""
+        return sum(item.quantity for item in self._items.values())
+
+    def clear(self):
+        """Vacia el carrito: elimina todos los items y restablece el descuento aplicado."""
+        self._items.clear()
+        self._discount_percent = Decimal('0')
+
     def apply_discount(self, percent):
         percent = Decimal(str(percent))
         if percent < 0 or percent > 50:

@@ -8,6 +8,10 @@ Enviar cualquier prompt y observar, en orden, que hook participa y para que sirv
 ```bash
 python scripts/simular_prompt.py "crea una funcion suma"
 ```
+
+
+
+
 Veras una secuencia como:
 
 ```text

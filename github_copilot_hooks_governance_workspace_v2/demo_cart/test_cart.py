@@ -33,6 +33,29 @@ class ShoppingCartTests(unittest.TestCase):
         self.cart.update('KB-01', 0)
         self.assertEqual(len(self.cart.items), 0)
 
+    def test_item_count_reflects_total_quantity(self):
+        self.cart.add(self.keyboard, 2)
+        self.cart.add(self.mouse, 3)
+        self.assertEqual(self.cart.item_count(), 5)
+
+    def test_clear_removes_all_items(self):
+        self.cart.add(self.keyboard, 2)
+        self.cart.add(self.mouse, 1)
+        self.cart.clear()
+        self.assertEqual(len(self.cart.items), 0)
+        self.assertEqual(self.cart.item_count(), 0)
+        self.assertEqual(self.cart.subtotal(), Decimal('0.00'))
+
+    def test_clear_resets_discount(self):
+        self.cart.add(self.keyboard, 1)
+        self.cart.apply_discount(10)
+        self.cart.clear()
+        self.assertEqual(self.cart.discount_amount(), Decimal('0.00'))
+
+    def test_clear_on_empty_cart_is_safe(self):
+        self.cart.clear()
+        self.assertEqual(len(self.cart.items), 0)
+
     def test_apply_discount(self):
         self.cart.add(self.keyboard, 1)
         self.cart.apply_discount(10)

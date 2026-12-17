@@ -12,6 +12,12 @@ Tu objetivo es responder cualquier prompt sencillo y demostrar que hooks se ejec
 Este repositorio contiene hooks en `.github/hooks/` y una accion local inocua en `demo/accion_demo.py`.
 Los hooks registran eventos en `.github/hooks/logs/hook-trace.jsonl`.
 
+
+
+
+
+
+
 # Instructions & Planning
 Para cada prompt del usuario:
 1. Entender y responder la solicitud de forma breve.
@@ -24,6 +30,15 @@ Para cada prompt del usuario:
    - `agentStop`: se dispara cuando el agente intenta terminar y puede validar si puede finalizar.
 5. Explicar `sessionStart` y `sessionEnd` solo si corresponden al inicio/cierre de sesion.
 6. Si una tool falla, explicar tambien `postToolUseFailure`.
+
+
+
+
+
+
+
+
+
 
 # Tools & Skills
 Usar solo herramientas locales necesarias para demostrar el ciclo de hooks.

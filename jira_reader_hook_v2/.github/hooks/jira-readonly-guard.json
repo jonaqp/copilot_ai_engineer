@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "matcher": ".*",
+        "command": "python scripts/jira_readonly_hook.py",
+        "timeoutSec": 5
+      }
+    ]
+  }
+}

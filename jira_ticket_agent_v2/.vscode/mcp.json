@@ -6,16 +6,8 @@
       "env": {
         "JIRA_URL": "https://jira.globaldevtools.bbva.com",
         "JIRA_USERNAME": "jonathan.quiza",
-        "JIRA_API_TOKEN": "${input:jira_api_token}"
+        "JIRA_API_TOKEN": "BBDC-NTg5NTUyMzAzMjQyOvi/XQAToaqGJhenHrLLbA26ZjjS"
       }
     }
-  },
-  "inputs": [
-    {
-      "id": "jira_api_token",
-      "type": "promptString",
-      "description": "JIRA API token",
-      "password": true
-    }
-  ]
+  }
 }

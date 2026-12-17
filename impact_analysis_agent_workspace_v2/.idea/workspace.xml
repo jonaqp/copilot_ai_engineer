@@ -5,17 +5,75 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b6c25f13-374c-4898-95f1-c86975ad8756" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../copilot_orchestration_agent_workspace_v2/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../copilot_orchestration_agent_workspace_v2/.idea/modules.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../frontend_agent_workspace_v2/.idea/frontend_agent_workspace_v2.iml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../frontend_agent_workspace_v2/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../frontend_agent_workspace_v2/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../github_copilot_hooks_governance_workspace_v2/.idea/github_copilot_hooks_governance_workspace_v2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.github/agents/jira-ticket-reader.agent.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.github/hooks/jira-readonly-guard.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.idea/jira_reader_hook_v2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/PROMPT_EXAMPLES.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/USAGE_GUIDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/VALIDATION_REPORT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/config/jetbrains-mcp.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/demo/ticket-sample.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/scripts/demo_reader.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_reader_hook_v2/scripts/jira_readonly_hook.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_ticket_agent_v2/.idea/jira_ticket_agent_v2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jira_ticket_reader_agent_workspace_v3/.idea/jira_ticket_reader_agent_workspace_v3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../copilot_orchestration_agent_workspace_v2/demo_orchestration/orchestration-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/../copilot_orchestration_agent_workspace_v2/demo_orchestration/orchestration-report.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../copilot_orchestration_agent_workspace_v2/demo_orchestration/run/plan.json" beforeDir="false" afterPath="$PROJECT_DIR$/../copilot_orchestration_agent_workspace_v2/demo_orchestration/run/plan.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../copilot_orchestration_agent_workspace_v2/demo_orchestration/run/result.json" beforeDir="false" afterPath="$PROJECT_DIR$/../copilot_orchestration_agent_workspace_v2/demo_orchestration/run/result.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend_agent_workspace_v2/.github/agents/frontend-ui.agent.md" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend_agent_workspace_v2/.github/agents/frontend-ui.agent.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend_agent_workspace_v2/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend_agent_workspace_v2/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../frontend_agent_workspace_v2/examples/basic-guide.html" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend_agent_workspace_v2/examples/basic-guide.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../functional_test_agent_v2/tests/test_domain.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../functional_test_agent_v2/tests/test_flask_functional.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.github/agents/impact-radar.agent.md" beforeDir="false" afterPath="$PROJECT_DIR$/.github/agents/impact-radar.agent.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/.github/agents/hooks-governance-lab.agent.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/.github/hooks/copilot-hooks-lab.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/.github/hooks/logs.gitkeep" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/.github/hooks/scripts/hook_handler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/.github/hooks/session-prompt-demo.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../frontend_agent_workspace_v2/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/HOOK_CATALOG.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/PROMPT_EXAMPLES.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/USAGE_GUIDE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/VALIDATION_REPORT.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/demo_app/calculator.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/demo_app/test_calculator.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/reports/scenarios.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/reports/simulation.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/scripts/run_demo_scenarios.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/scripts/simulate_hooks.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workscape_v2/scripts/validate_workspace.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workspace_v2/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../github_copilot_hooks_governance_workspace_v2/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workspace_v2/demo_cart/cart.py" beforeDir="false" afterPath="$PROJECT_DIR$/../github_copilot_hooks_governance_workspace_v2/demo_cart/cart.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_governance_workspace_v2/demo_cart/test_cart.py" beforeDir="false" afterPath="$PROJECT_DIR$/../github_copilot_hooks_governance_workspace_v2/demo_cart/test_cart.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_workspace_v2/.github/agents/hooks-explicador.agent.md" beforeDir="false" afterPath="$PROJECT_DIR$/../github_copilot_hooks_workspace_v2/.github/agents/hooks-explicador.agent.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_workspace_v2/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../github_copilot_hooks_workspace_v2/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_workspace_v2/HOOKS_EN_UNA_PAGINA.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_workspace_v2/USAGE_GUIDE.md" beforeDir="false" afterPath="$PROJECT_DIR$/../github_copilot_hooks_workspace_v2/USAGE_GUIDE.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../github_copilot_hooks_workspace_v2/VALIDATION_REPORT.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../host_to_cobol_agent_workspace_v2/demo_host_migration/target_cobol/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/impact_analysis_agent_workspace_v2.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/impact_analysis_agent_workspace_v2.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/references/graph-visualization-standard.md" beforeDir="false" afterPath="$PROJECT_DIR$/.github/references/graph-visualization-standard.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/references/impact-analysis-standard.md" beforeDir="false" afterPath="$PROJECT_DIR$/.github/references/impact-analysis-standard.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/references/risk-model.md" beforeDir="false" afterPath="$PROJECT_DIR$/.github/references/risk-model.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PROMPT_EXAMPLES.md" beforeDir="false" afterPath="$PROJECT_DIR$/PROMPT_EXAMPLES.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/demo_arch_radar/static-demo.html" beforeDir="false" afterPath="$PROJECT_DIR$/demo_arch_radar/static-demo.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent_1/.idea/jira-workflow-automation-agent.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../jira-workflow-automation-agent_1/.idea/jira-workflow-automation-agent.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira_ticket_agent_v2/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../jira_ticket_agent_v2/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira_ticket_agent_v2/.vscode/mcp.json" beforeDir="false" afterPath="$PROJECT_DIR$/../jira_ticket_agent_v2/.vscode/mcp.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira_ticket_agent_v2/PROMPT_EXAMPLES.md" beforeDir="false" afterPath="$PROJECT_DIR$/../jira_ticket_agent_v2/PROMPT_EXAMPLES.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,6 +84,9 @@
     <persistenceIdMap>
       <entry key="_D:/bbva/HOLDING_JONATHAN/copilot_ai_engineer/impact_analysis_agent_workspace_v2" value="3JI6fVKEo6jH0lzHfLehImNwAEt" />
     </persistenceIdMap>
+  </component>
+  <component name="CopilotUserSelectedChatMode">
+    <option name="chatModeId" value="file:///d%3A/bbva/HOLDING_JONATHAN/copilot_ai_engineer/impact_analysis_agent_workspace_v2/.github/agents/impact-radar.agent.md" />
   </component>
   <component name="FlaskConsoleOptions" custom-start-script="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))">
     <envs>
@@ -41,22 +102,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "jonaqp"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jonaqp&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/jonaqp/copilot_ai_engineer.git",
-    "accountId": "b1a564ac-e69f-496a-a51a-2394279e5ec5"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jonaqp/copilot_ai_engineer.git&quot;,
+    &quot;accountId&quot;: &quot;b1a564ac-e69f-496a-a51a-2394279e5ec5&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 6
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="3JI6fVKEo6jH0lzHfLehImNwAEt" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -66,6 +127,7 @@
   "keyToString": {
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "#1 on develop",
+    "last_opened_file_path": "D:/bbva/HOLDING_JONATHAN/copilot_ai_engineer",
     "node.js.detected.package.eslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
@@ -95,6 +157,8 @@
       <option name="presentableId" value="Default" />
       <updated>1789336348981</updated>
       <workItem from="1789336350837" duration="1302000" />
+      <workItem from="1789423205946" duration="608000" />
+      <workItem from="1789507589427" duration="607000" />
     </task>
     <servers />
   </component>

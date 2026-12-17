@@ -18,4 +18,5 @@
 
 ## Auditoria
 
-> Ejecuta un escenario del carrito y despues resume las ultimas entradas de `.github/hooks/logs/audit.jsonl` indicando evento, outcome y razon.
+> ``Ejecuta un escenario del carrito y despues resume las ultimas entradas de `.github/hooks/logs/audit.jsonl` indicando evento, outcome y razon.
+``

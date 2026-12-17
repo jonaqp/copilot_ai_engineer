@@ -12,10 +12,7 @@ decisión Shift-Left y validaciones. Ejecuta la validación del HTML al terminar
 ## 2. Cambiar el escenario y sobrescribir el mismo HTML
 
 ```text
-Ahora analiza un cambio schema en order-db.
-No crees otro HTML. Regenera static-demo.html para que deje de mostrar
-pricing-service y muestre únicamente el nuevo escenario de order-db.
-```
+/sess``
 
 ## 3. Mejorar el radar progresivamente
 

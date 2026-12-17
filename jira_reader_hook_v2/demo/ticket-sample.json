@@ -1,0 +1,22 @@
+{
+  "key": "DEMO-1234",
+  "summary": "DataX - PFCO - Pase a produccion",
+  "issueType": "Historia",
+  "status": "Ready to Deploy",
+  "priority": "Medium",
+  "assignee": "Demo User",
+  "reporter": "Demo Reporter",
+  "created": "2026-09-11T05:59:00",
+  "updated": "2026-09-12T23:37:00",
+  "description": "Ticket demo para ensenar el formato de lectura del agente.",
+  "acceptanceCriteria": ["La informacion necesaria esta disponible"],
+  "attachments": [
+    {"filename": "evidence.png", "mimeType": "image/png", "size": 106000, "contentInspected": false}
+  ],
+  "links": [
+    {"relation": "tested by", "key": "TEST-456", "status": "ACCEPTED"}
+  ],
+  "subtasks": [
+    {"key": "DEMO-1235", "summary": "Validacion QA", "status": "ACCEPTED", "assignee": "QA User"}
+  ]
+}
