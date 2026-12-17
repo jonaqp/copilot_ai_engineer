@@ -1,0 +1,107 @@
+{
+  "timing": {
+    "validation_started_at": "2026-09-13T20:33:57-05:00",
+    "note": "Solo lectura; no se modificaron archivos de codigo ni de otros agentes",
+    "validation_finished_at": "2026-09-13T20:34:XX-05:00"
+  },
+  "files_changed": [],
+  "source_run_ids": {
+    "contract-specialist": "superstore-contracts-20260913T203131-0500-17d5887",
+    "testing-specialist": "superstore-testing-20260913T203124-0500",
+    "integration-specialist": "superstore-integration-20260913T203141-0500",
+    "orchestration_run": "superstore-aggregate-20260913T203257-0500"
+  },
+  "run_id": "superstore-aggregate-20260913T203257-0500",
+  "agent": "validation-specialist",
+  "checks": [
+    {
+      "status": "PASS",
+      "detail": "contract-specialist, integration-specialist y testing-specialist presentes en aggregate.json",
+      "id": "packets-present-3of3"
+    },
+    {
+      "status": "PASS",
+      "detail": "Los 3 run_id de origen (203124-203141) son coherentes en tiempo con aggregation_run_id (203257) del mismo dia/sesion; agrupados por un unico run de orquestacion",
+      "id": "run-id-consistency"
+    },
+    {
+      "status": "FAIL_EXCLUDED",
+      "detail": "plan.json/result.json (run_id=run-20260914T000613Z, mtime 19:41:26) reportan PASS pleno sin BLOCKED/FAIL, contradiciendo aggregate.json (mtime 20:33:37, mas reciente). Se excluyen por no ser el agregado indicado y por ocultar hallazgos; se registran como riesgo, no se usan como evidencia de cierre",
+      "id": "stale-artifact-detection"
+    },
+    {
+      "status": "PASS",
+      "detail": "aggregate.json expone explicitamente FAIL (initial_direct_smoke_attempt) y BLOCKED (existing_checkout_test_runner) del packet integration-specialist en su array checks y en conflicts[], pese a que ese packet se autoreporto como PASS global",
+      "id": "no-hidden-fail-blocked"
+    },
+    {
+      "status": "PASS",
+      "detail": "conflicts[0] documenta el mismatch status-vs-checks de integration-specialist y su reclasificacion correcta a PASS_WITH_CONDITIONS",
+      "id": "conflict-reclassification-audit"
+    },
+    {
+      "status": "PASS",
+      "detail": "Contrato (request/response/compat) PASS; deterministic_checkout_contract_smoke PASS cubriendo CONFIRMED/insufficient_stock/invalid_token/unknown SKU/invalid qty; repository_integrity PASS; unittest focalizado y discover PASS (3 tests)",
+      "id": "structural-critical-coverage"
+    },
+    {
+      "status": "BLOCKED",
+      "detail": "Riesgo HIGH sin remediar: 'reserve no descuenta stock' (integration-specialist); no hay evidencia de fix o aceptacion formal",
+      "id": "unresolved-high-risk"
+    },
+    {
+      "status": "BLOCKED",
+      "detail": "pytest no instalado; suite oficial existing_checkout_test_runner no ejecutada, solo smoke determinista alternativo",
+      "id": "test-runner-gap"
+    },
+    {
+      "status": "FAIL",
+      "detail": "Los 3 packets reportan files_changed=[] sin diff verificable contra el codigo real",
+      "id": "files-changed-evidence"
+    },
+    {
+      "status": "PASS",
+      "detail": "aggregate_status declarado = PASS_WITH_CONDITIONS, coincide con el status final emitido aqui",
+      "id": "aggregate-status-alignment"
+    }
+  ],
+  "evidence": [
+    "demo_orchestration/run/aggregate.json",
+    "demo_orchestration/superstore/contracts/order-request.json",
+    "demo_orchestration/superstore/contracts/order-response.json",
+    "demo_orchestration/superstore/services/orders.py"
+  ],
+  "risks": [
+    {
+      "description": "reserve no descuenta stock (no remediado)",
+      "source": "integration-specialist",
+      "severity": "HIGH"
+    },
+    {
+      "description": "pytest ausente; suite oficial no ejecutada",
+      "source": "integration-specialist",
+      "severity": "MEDIUM"
+    },
+    {
+      "description": "catalog-service referenciado sin definicion/contrato propio verificado",
+      "source": "integration-specialist",
+      "severity": "MEDIUM"
+    },
+    {
+      "description": "Existe un artefacto paralelo (plan.json/result.json, run-20260914T000613Z) que reporta PASS pleno sin exponer FAIL/BLOCKED; riesgo de que un consumidor use ese artefacto en vez de aggregate.json y crea una falsa sensacion de cierre limpio",
+      "source": "validation-specialist",
+      "severity": "MEDIUM"
+    },
+    {
+      "description": "Sin versionado/estrategia de evolucion de contrato",
+      "source": "contract-specialist",
+      "severity": "MEDIUM"
+    },
+    {
+      "description": "unittest discover no amplia cobertura mas alla de la suite focalizada",
+      "source": "testing-specialist",
+      "severity": "LOW"
+    }
+  ],
+  "status": "PASS WITH CONDITIONS"
+}

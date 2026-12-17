@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fc65afde-01ab-4447-ae9a-7485c53bdeb5" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../apx-development-agent/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../apx-development-agent/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../apx-development-agent/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.env.example" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/agents/cells-frontend-agent.agent.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/mcp/demo_server.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/mcp/local-demo-mcp.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/skills/accessibility-review/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/skills/accessibility-review/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/skills/cells-component-development/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/skills/cells-component-development/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/skills/frontend-code-review/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/skills/frontend-code-review/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/skills/frontend-testing/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.github/skills/frontend-testing/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.idea/cells-frontend-agent.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/.vscode/mcp.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/agent_config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/docs/SECURITY.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/docs/USAGE_GUIDE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/static/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/templates/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../cells-frontend-agent/tests/test_app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.env.example" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/agents/jira-workflow-automation-agent.agent.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/mcp/demo_server.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/mcp/local-demo-mcp.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/skills/change-request-validation/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/skills/change-request-validation/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/skills/jira-ticket-authoring/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/skills/jira-ticket-authoring/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/skills/status-reporting/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/skills/status-reporting/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/skills/workflow-triage/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.github/skills/workflow-triage/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.idea/jira-workflow-automation-agent.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/.vscode/mcp.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/agent_config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/docs/SECURITY.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/docs/USAGE_GUIDE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/static/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/templates/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../jira-workflow-automation-agent/tests/test_app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../legacy-host-modernization-agent/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../legacy-host-modernization-agent/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.env.example" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/agents/production-readiness-agent.agent.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/mcp/demo_server.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/mcp/local-demo-mcp.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/skills/crq-review/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/skills/crq-review/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/skills/deployment-risk/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/skills/deployment-risk/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/skills/production-readiness/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/skills/production-readiness/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/skills/rollback-plan/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.github/skills/rollback-plan/agents/openai.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.idea/production-readiness-agent.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/.vscode/mcp.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/agent_config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/docs/SECURITY.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/docs/USAGE_GUIDE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/static/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/templates/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../production-readiness-agent/tests/test_app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/MODEL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../security-hardening-agent/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../security-hardening-agent/README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/bbva/HOLDING_JONATHAN/copilot_ai_engineer/qa-testing-agent" value="3JAU7SXesZACa00XccmyJ9tpCFW" />
+    </persistenceIdMap>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jonaqp&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jonaqp/copilot_ai_engineer.git&quot;,
+    &quot;accountId&quot;: &quot;b1a564ac-e69f-496a-a51a-2394279e5ec5&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3JAU7SXesZACa00XccmyJ9tpCFW" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python tests.Python tests in test_local_mcp.py.executor": "Run",
+    "Python.run_demo_flow.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "#1 on develop",
+    "last_opened_file_path": "D:/bbva/HOLDING_JONATHAN/copilot_ai_engineer/frontend_agent_workspace",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python tests.Python tests in test_local_mcp.py">
+    <configuration name="qa-testing-agent" type="PythonConfigurationType" factoryName="Python">
+      <module name="qa-testing-agent" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="run_demo_flow" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="qa-testing-agent" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/scripts/run_demo_flow.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests in test_local_mcp.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="qa-testing-agent" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/scripts" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/scripts/test_local_mcp.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.Python tests in test_local_mcp.py" />
+        <item itemvalue="Python.run_demo_flow" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-PY-242.26775.22" />
+        <option value="bundled-python-sdk-9f73701ac511-399fe30bd8c1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-242.26775.22" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fc65afde-01ab-4447-ae9a-7485c53bdeb5" name="Changes" comment="" />
+      <created>1789103198924</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1789103198924</updated>
+      <workItem from="1789103199987" duration="1013000" />
+      <workItem from="1789166229551" duration="5116000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/qa_testing_agent$.coverage" NAME=" Coverage Results" MODIFIED="1789167302029" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
+    <SUITE FILE_PATH="coverage/qa_testing_agent$run_demo_flow.coverage" NAME="run_demo_flow Coverage Results" MODIFIED="1789167262040" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/scripts" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

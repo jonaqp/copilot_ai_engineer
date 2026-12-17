@@ -1,0 +1,53 @@
+{
+  "source_requirement": "DEMO-123",
+  "tests": [
+    {
+      "test_key": null,
+      "summary": "Transferencia exitosa",
+      "status": "New",
+      "preconditions": [
+        "Archivo de entrada valido"
+      ],
+      "steps": [
+        {
+          "index": 1,
+          "action": "Ejecutar transferencia en entorno previo",
+          "data": "archivo_controlado.csv",
+          "expected": "Proceso finaliza OK y registra conteos"
+        }
+      ],
+      "evidence_required": [
+        "log de ejecucion",
+        "captura de conteos origen/destino"
+      ],
+      "test_execution": {
+        "key": null,
+        "status": "New",
+        "evidence": []
+      }
+    },
+    {
+      "test_key": null,
+      "summary": "Archivo invalido",
+      "status": "New",
+      "preconditions": [],
+      "steps": [
+        {
+          "index": 1,
+          "action": "Procesar archivo con cabecera incorrecta",
+          "data": "",
+          "expected": "Proceso rechaza entrada y genera error controlado"
+        }
+      ],
+      "evidence_required": [
+        "captura/archivo por fuente"
+      ],
+      "test_execution": {
+        "key": null,
+        "status": "New",
+        "evidence": []
+      }
+    }
+  ],
+  "note": "Artefacto previo a publicacion. Confirmar plantilla Xray DQA vigente y no publicar sin aprobacion."
+}

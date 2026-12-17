@@ -1,0 +1,9 @@
+{
+  "format": "jacoco",
+  "line_coverage_pct": 82.0,
+  "covered_lines": 82,
+  "total_lines": 100,
+  "threshold_pct": 80.0,
+  "meets_threshold": true,
+  "note": "Cobertura global; no afirmar new-code coverage salvo que el reporte la provea."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jira Ticket Reader"
+  short_description: "Read-only Jira ticket inspection and validation"
+  brand_color: "#1464A5"

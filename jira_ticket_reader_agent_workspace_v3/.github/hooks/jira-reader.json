@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 scripts/jira_readonly_guard.py",
+        "powershell": "python scripts/jira_readonly_guard.py",
+        "timeoutSec": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "python3 scripts/jira_tool_audit.py",
+        "powershell": "python scripts/jira_tool_audit.py",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

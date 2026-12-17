@@ -1,0 +1,35 @@
+{
+  "programs": [
+    {
+      "file": "demo_host_migration\\legacy_host\\src\\ACCTUPD.host",
+      "program": "ACCTUPD",
+      "calls": []
+    },
+    {
+      "file": "demo_host_migration\\legacy_host\\src\\BALQRY.host",
+      "program": "BALQRY",
+      "calls": []
+    },
+    {
+      "file": "demo_host_migration\\legacy_host\\src\\BATCHSETTLE.host",
+      "program": "BATCHSETTLE",
+      "calls": [
+        "ACCTUPD"
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "file": "demo_host_migration\\legacy_host\\layouts\\ACCOUNT.rec",
+      "name": "ACCOUNT.rec"
+    }
+  ],
+  "jobs": [
+    {
+      "file": "demo_host_migration\\legacy_host\\jcl\\SETTLE.jcl",
+      "programs": [
+        "BATCHSETTLE"
+      ]
+    }
+  ]
+}

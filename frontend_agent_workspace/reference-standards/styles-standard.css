@@ -1,0 +1,43 @@
+/* reference-standards/styles-standard.css */
+:root {
+    --ux-primary-color: #004481;
+    --ux-secondary-color: #1464A5;
+    --ux-bg-color: #F4F4F4;
+    --ux-border-color: #D3D3D3;
+    --ux-text-main: #121212;
+}
+
+.ux-local-panel {
+    background-color: #FFFFFF;
+    border: 1px solid var(--ux-border-color);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.ux-local-panel-header {
+    background-color: var(--ux-bg-color);
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--ux-border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ux-local-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.ux-local-table th, .ux-local-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--ux-border-color);
+}
+
+.ux-local-table th {
+    background-color: var(--ux-bg-color);
+    font-weight: 600;
+    color: var(--ux-primary-color);
+}

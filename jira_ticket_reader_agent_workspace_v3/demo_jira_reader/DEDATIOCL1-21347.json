@@ -1,0 +1,32 @@
+{
+  "key": "DEDATIOCL1-21347",
+  "summary": "DataX - PFCO - Pase a produccion",
+  "issue_type": "Story",
+  "status": "READY TO DEPLOY",
+  "priority": "Medium",
+  "assignee": "Demo Assignee",
+  "reporter": "Demo Reporter",
+  "description": "Pase a produccion de componentes DataX/PFCO. Incluye origen, destino, adaptadores y objetos de datos.",
+  "labels": ["DATAX", "PROMOCION_NUEVA"],
+  "components": ["Transfers", "DataObjects", "Schemas", "Adapters"],
+  "fix_versions": ["tech-demo-0.0.1"],
+  "sprint": "Sprint 4",
+  "created": "2026-09-11T05:59:00-05:00",
+  "updated": "2026-09-12T23:37:00-05:00",
+  "due_date": "2026-09-12",
+  "definition_of_ready": "4/4",
+  "definition_of_done": "1/1",
+  "acceptance_criteria": "El desarrollo y despliegue deben cumplir los lineamientos definidos y contar con evidencias de certificacion.",
+  "attachments": [
+    {"filename": "DQA.jpg", "size": 1415577, "mime": "image/jpeg", "content_validation": "UNKNOWN"},
+    {"filename": "Matriz_Escalamiento.png", "size": 115712, "mime": "image/png", "content_validation": "UNKNOWN"}
+  ],
+  "issue_links": [
+    {"relation": "in Deployment", "key": "DEDATIOCL1-21145", "status": "DEPLOYED"},
+    {"relation": "tested by", "key": "DEDATIOCL1-21267", "status": "ACCEPTED"}
+  ],
+  "subtasks": [
+    {"key": "DEMO-1", "summary": "Validacion funcional", "status": "ACCEPTED"},
+    {"key": "DEMO-2", "summary": "Validacion QA", "status": "ACCEPTED"}
+  ]
+}

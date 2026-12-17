@@ -1,0 +1,96 @@
+{
+  "aggregation_run_id": "superstore-aggregate-20260913T203257-0500",
+  "source": "multiagent-result-aggregator",
+  "packets": [
+    {
+      "agent": "contract-specialist",
+      "run_id": "superstore-contracts-20260913T203131-0500-17d5887",
+      "reported_status": "PASS",
+      "checks": [
+        { "id": "request-required-fields", "status": "PASS" },
+        { "id": "request-types", "status": "PASS" },
+        { "id": "response-required-fields", "status": "PASS" },
+        { "id": "response-status-values", "status": "PASS" },
+        { "id": "compatibility", "status": "PASS" },
+        { "id": "scoped-file-integrity", "status": "PASS" }
+      ],
+      "evidence": ["contracts/order-request.json", "contracts/order-response.json", "services/orders.py"],
+      "risks": [
+        { "severity": "MEDIUM", "description": "Sin versionado/estrategia de evolución de contrato" },
+        { "severity": "MEDIUM", "description": "Tipos/obligatoriedad de campos opcionales de respuesta no definidos" },
+        { "severity": "LOW", "description": "Sin restricciones semánticas en request" },
+        { "severity": "LOW", "description": "Sin validación de tipos en runtime" }
+      ],
+      "files_changed": []
+    },
+    {
+      "agent": "integration-specialist",
+      "run_id": "superstore-integration-20260913T203141-0500",
+      "reported_status": "PASS",
+      "checks": [
+        { "id": "integration_contract_inspection", "status": "PASS" },
+        { "id": "existing_checkout_test_runner", "status": "BLOCKED", "detail": "exit 1 - pytest no instalado" },
+        { "id": "initial_direct_smoke_attempt", "status": "FAIL", "detail": "exit 1 - error de quoting en PowerShell antes de ejecutar Python" },
+        { "id": "deterministic_checkout_contract_smoke", "status": "PASS", "detail": "exit 0 - cubre CONFIRMED, insufficient_stock, invalid_token, unknown SKU (KeyError), invalid qty (ValueError) y dependencias" },
+        { "id": "repository_integrity", "status": "PASS" }
+      ],
+      "evidence": [],
+      "risks": [
+        { "severity": "MEDIUM", "description": "pytest ausente en el entorno; suite oficial de test runner no ejecutable" },
+        { "severity": "MEDIUM", "description": "catalog-service referenciado pero sin definición explícita" },
+        { "severity": "HIGH", "description": "reserve no descuenta stock" }
+      ],
+      "files_changed": []
+    },
+    {
+      "agent": "testing-specialist",
+      "run_id": "superstore-testing-20260913T203124-0500",
+      "reported_status": "PASS",
+      "checks": [
+        { "id": "unittest_focalizado", "status": "PASS", "detail": "3 tests" },
+        { "id": "unittest_discover", "status": "PASS", "detail": "3 tests" },
+        { "id": "validate_workspace", "status": "PASS" },
+        { "id": "git_status_observado", "status": "PASS" }
+      ],
+      "evidence": [],
+      "risks": [
+        { "severity": "LOW", "description": "unittest discover solo contiene la misma suite (cobertura no ampliada)" },
+        { "severity": "MEDIUM", "description": "worktree preexistente sucio" },
+        { "severity": "MEDIUM", "description": "cambio concurrente en .idea/misc.xml no atribuible" }
+      ],
+      "files_changed": []
+    }
+  ],
+  "normalized_statuses": {
+    "contract-specialist": "PASS",
+    "integration-specialist": "PASS_WITH_CONDITIONS",
+    "testing-specialist": "PASS"
+  },
+  "conflicts": [
+    {
+      "type": "status_check_mismatch",
+      "agent": "integration-specialist",
+      "description": "El packet declara status global PASS pero contiene un check FAIL (initial_direct_smoke_attempt) y un check BLOCKED (existing_checkout_test_runner). El PASS global no refleja estos resultados; se reclasifica como PASS_WITH_CONDITIONS y ambos hallazgos se preservan explícitamente.",
+      "severity": "MEDIUM"
+    }
+  ],
+  "missing_evidence": [
+    "Ningún packet reporta files_changed, no hay diff/evidencia de artefactos modificados para contrastar contra el código real",
+    "pytest no disponible: no se ejecutó la suite oficial existing_checkout_test_runner, solo el smoke determinista alternativo",
+    "catalog-service mencionado como dependencia pero sin definición/contrato propio verificado",
+    "No hay evidencia de que 'reserve no descuenta stock' haya sido remediado o aceptado formalmente como comportamiento esperado"
+  ],
+  "risks": [
+    { "severity": "HIGH", "source": "integration-specialist", "description": "reserve no descuenta stock" },
+    { "severity": "MEDIUM", "source": "integration-specialist", "description": "pytest ausente en el entorno" },
+    { "severity": "MEDIUM", "source": "integration-specialist", "description": "catalog-service referenciado pero sin definición explícita" },
+    { "severity": "MEDIUM", "source": "contract-specialist", "description": "Sin versionado/estrategia de evolución de contrato" },
+    { "severity": "MEDIUM", "source": "contract-specialist", "description": "Tipos/obligatoriedad de campos opcionales de respuesta no definidos" },
+    { "severity": "MEDIUM", "source": "testing-specialist", "description": "worktree preexistente sucio" },
+    { "severity": "MEDIUM", "source": "testing-specialist", "description": "cambio concurrente en .idea/misc.xml no atribuible" },
+    { "severity": "LOW", "source": "contract-specialist", "description": "Sin restricciones semánticas en request" },
+    { "severity": "LOW", "source": "contract-specialist", "description": "Sin validación de tipos en runtime" },
+    { "severity": "LOW", "source": "testing-specialist", "description": "unittest discover solo contiene la misma suite" }
+  ],
+  "aggregate_status": "PASS_WITH_CONDITIONS"
+}
